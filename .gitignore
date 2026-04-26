@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dashboard/node_modules/
+dashboard/.next/
+dashboard/dist/
+dashboard/build/
+
+# Models (large binary)
+*.pt
+*.pth
+*.onnx
+
+# OS
+.DS_Store
+.idea/
+*.swp
+
+# Logs / temp
+*.log
+/tmp/
+
+# Recorded media (not source code)
+*.mp4
+*.webm
+*.jpg
+*.jpeg
+*.png
